@@ -1,0 +1,4 @@
+id,nosaukums,teksts,izvele_a,merkis_a
+1,Krustceles,"""Tu stāvi uz putekļaians takas, kas ved uz prieķsu un pa kreisi. Mežs ir aiz muguras.""",Peldēt,2
+2,Vecais mežs,"""Koki šeit aug tik cieši, ka gaisma gandrīz neiespīd. Taka turpinās uz austrumiem.""",Iet tālāk,3
+3,Upes krasts,"""Pirms tevis plešas plata upe. Ūdens izskatās dziļš, bet mierīgs.""",Atgriezties,1
