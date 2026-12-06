@@ -1,0 +1,92 @@
+[
+  {
+    "teksts": "Kurā organoīdā notiek fotosintēze?",
+    "varianti": [
+      "Mitohondrijā",
+      "Hloroplastā",
+      "Ribosomā"
+    ],
+    "pareizais": 1
+  },
+  {
+    "teksts": "Kura slāpekļa bāze DNS molekulā veido pāri ar adenīnu?",
+    "varianti": [
+      "Citozīns",
+      "Guanīns",
+      "Timīns"
+    ],
+    "pareizais": 2
+  },
+  {
+    "teksts": "Ko kuņģī šķeļ pepsīns?",
+    "varianti": [
+      "Olbaltumvielas",
+      "Cieti",
+      "Taukus"
+    ],
+    "pareizais": 0
+  },
+  {
+    "teksts": "Kas notiek ar auga šūnu, ja osmozes ceļā tajā ieplūst ūdens?",
+    "varianti": [
+      "Samazinās šūnas tilpums",
+      "Palielinās turgors",
+      "Izšķīst šūnapvalks"
+    ],
+    "pareizais": 1
+  },
+  {
+    "teksts": "Kurā šūnas cikla posmā dubultojas DNS?",
+    "varianti": [
+      "G1 fāzē",
+      "M fāzē",
+      "S fāzē"
+    ],
+    "pareizais": 2
+  },
+  {
+    "teksts": "Kuri augu vadaudi pārvada ūdeni no saknēm uz lapām?",
+    "varianti": [
+      "Koksne",
+      "Lūksne",
+      "Segaudi"
+    ],
+    "pareizais": 0
+  },
+  {
+    "teksts": "Kāds process veido olbaltumvielu pēc informācijas mRNS molekulā?",
+    "varianti": [
+      "Transkripcija",
+      "Translācija",
+      "Replikācija"
+    ],
+    "pareizais": 1
+  },
+  {
+    "teksts": "Kāds būs hromosomu skaits cilvēka normālā olšūnā?",
+    "varianti": [
+      "46",
+      "92",
+      "23"
+    ],
+    "pareizais": 2
+  },
+  {
+    "teksts": "Kuras asins šūnas ar hemoglobīna palīdzību pārvadā skābekli?",
+    "varianti": [
+      "Eritrocīti",
+      "Leikocīti",
+      "Trombocīti"
+    ],
+    "pareizais": 0
+  },
+  {
+    "teksts": "Kas raksturīgs aktīvajam vielu transportam caur membrānu?",
+    "varianti": [
+      "Tas vienmēr notiek bez olbaltumvielām",
+      "Vielas var pārvietot pret koncentrācijas gradientu, patērējot enerģiju",
+      "Tas notiek tikai atmirušās šūnās"
+    ],
+    "pareizais": 1
+  }
+]
