@@ -11,7 +11,6 @@
 | 3 | Nolasu katra fotoattēla uzņemšanas datumu. | A | Programma var nolasīt datumu no katra fotoattēla metadatiem. |
 | 4 | Katram atšķirīgajam datumam izveidoju vienu apakšmapi. | A | Ja attiecīgā datuma mapes vēl nav, programma to izveido. |
 | 5 | Pārvietoju katru fotoattēlu uz tā uzņemšanas datuma mapi. | A | Visiem fotoattēliem ir viens noteikums – mapes nosaukumam jāsakrīt ar uzņemšanas datumu. |
-
 | 6 | Izvēlos fotoattēlus ekskursijas albumam. | D | Programma parāda priekšskatījumus, bet es izlemju, kurus fotoattēlus iekļaut albumā. |
 
 Programma varētu manā vietā izdarīt soli Nr. 5, jo tā var nolasīt fotoattēla uzņemšanas datumu un pēc tā izvēlēties atbilstošo mapi.
